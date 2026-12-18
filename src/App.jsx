@@ -1,7 +1,12 @@
-import './App.css'
+import { Game } from "./components/Game";
 
 function App() {
-  return
+  return (
+    <>
+      <h1>Memory Card</h1>
+      <Game />
+    </>
+  )
 }
 
 export default App
