@@ -1,0 +1,81 @@
+body {
+  background-image: radial-gradient(circle, #0A120F, #14261C);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #CDDECC;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 3rem;
+  font-size: 3.5rem;
+}
+
+.scores {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.scores > div {
+  border: 2px solid #287313;
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  flex: 1;
+  max-width: 300px;
+}
+
+.scores > div:nth-child(1) {
+  border-radius: 10px 0 0 10px;
+}
+
+.scores > div:nth-child(2) {
+  border-radius: 0 10px 10px 0;
+}
+
+.scores span {
+  font-size: 2rem;
+}
+
+.current-score {
+  color: #C9FF73;
+}
+
+.best-score {
+  color: #E8E2A5;
+}
+
+img {
+  display: block;
+  width: 100%;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 250px);
+  gap: 1rem;
+  justify-content: center;
+}
+
+.card > img {
+  cursor: pointer;
+  border: 1px solid #44653B;
+  border-radius: 10px;
+}
+
+.card > img:hover {
+  border-width: 3px;
+  border-color: #6ca70f;
+  box-shadow: 0px 0px 15px 2px #C9FF73;
+}
+
+.card > img:active {
+  scale: 1.1;
+}
